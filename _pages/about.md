@@ -5,7 +5,7 @@ permalink: /
 twitterfeed: false
 profile:
   align: right
-  image: prof_pic.png
+  image: prof_pic.jpg
   address: > 
     <p><ul>
         <li><a href="https://uwaterloo.ca/electrical-computer-engineering/profile/mcrowley">UWaterloo ProfileResearch</a></li>
