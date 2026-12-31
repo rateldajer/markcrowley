@@ -37,7 +37,7 @@ social: true
 		<ul class="list-group">
 		<li class="list-group-item"> 
 			<b>Every Term (4a/4b)</b> 
-				<a href="/ece499/">ECE 499 Engineering Project</a>
+				<a href="https://uwaterloo.ca/electrical-computer-engineering/ece-499-engineering-project">ECE 499 Engineering Project</a>
 		</li>
 		</ul>
 		</div>
